@@ -1,0 +1,38 @@
+[
+  {
+    "title": "NovaCloud launches AI delivery center in Singapore",
+    "summary": "NovaCloud announced a new AI delivery center focused on enterprise analytics and governance.",
+    "url": "https://www.novacloud.example/news/ai-delivery-center",
+    "source_name": "NovaCloud Newsroom",
+    "published_date": "2026-04-03",
+    "matched_keywords": ["AI", "delivery center", "analytics"],
+    "snippet": "The new center will serve regulated industries in Southeast Asia."
+  },
+  {
+    "title": "NovaCloud hiring director of data governance",
+    "summary": "The company posted a senior role for regional data governance leadership.",
+    "url": "https://careers.novacloud.example/jobs/director-data-governance",
+    "source_name": "NovaCloud Careers",
+    "published_date": "2026-04-06",
+    "matched_keywords": ["hiring", "director", "data governance"],
+    "snippet": "Candidates should build regional governance frameworks and compliance operations."
+  },
+  {
+    "title": "Singapore regulator issues new AI governance guidance for enterprise software vendors",
+    "summary": "Updated guidance affects software vendors serving regulated sectors.",
+    "url": "https://www.imda.gov.sg/news-and-events/announcements/2026/ai-governance-guidance",
+    "source_name": "IMDA",
+    "published_date": "2026-04-05",
+    "matched_keywords": ["guidance", "AI governance", "regulation"],
+    "snippet": "Organizations must improve explainability, risk controls, and audit readiness."
+  },
+  {
+    "title": "NovaCloud launches AI delivery center in Singapore",
+    "summary": "Duplicate syndicated copy of the company announcement.",
+    "url": "https://www.novacloud.example/news/ai-delivery-center?ref=social",
+    "source_name": "NovaCloud Newsroom",
+    "published_date": "2026-04-03",
+    "matched_keywords": ["AI", "delivery center"],
+    "snippet": "The new center will serve regulated industries in Southeast Asia."
+  }
+]
